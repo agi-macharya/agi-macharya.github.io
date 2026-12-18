@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Digest: 2026-12-18</title><link rel="stylesheet" href="style.css"></head><body>
+<p><a href="index.html">&larr; All digests</a></p>
+<h1>Daily Research Digest: Dec 18, 2026</h1>
+<p class="note"><b>Source note:</b> Most items date from Dec 16&ndash;18. Almost every robotics result here is company-run, with no independent replication. The Atlas, Agility, Unitree and Ora items, and the China standards guide, come from one secondary roundup (Why Humanoid?); I did not read the originals. No digests were published between Nov 12 and Dec 17.</p>
+
+<h2>Top 3 things to know</h2>
+<ol>
+<li><b>Physical Intelligence raised $1.5B at a $20.6B valuation and unveiled its &pi;1 model.</b> Existing backers Avenir and Lux Capital led the round. The valuation was $11.5B earlier this year. The company has not disclosed revenue or paying customers, so investors are paying for research progress.</li>
+<li><b>Amazon ran four robot stations for almost four hours on mostly unseen products.</b> One policy picked, scanned and sorted over 1,000 products, and only 14 of 1,089 test barcodes had appeared in training. People still refilled totes and fixed broken hardware. This is a research test, not a warehouse deployment.</li>
+<li><b>Databricks raised $4B at a $236B valuation, on the same day Ramp raised $3B.</b> Databricks reports a revenue run-rate above $8B, growing more than 70% a year. Ramp's round values it at $78B.</li>
+</ol>
+
+<h2>Robotics &amp; physical AI</h2>
+<ul>
+<li><b>&pi;1 handles longer tasks, by the company's own measure.</b> Physical Intelligence estimates how long a task can be, in human teleoperation time, before the model completes only half of it. It reports just under 7 minutes, up from 39 seconds eight months ago. It also says 49% of the shortest test tasks had appeared in similar form in training.</li>
+<li><b>Boston Dynamics' Atlas finished 98% of part sequences in a week-long test at Hyundai's Georgia plant.</b> That figure includes assisted sequences. A person stepped in about every 20 minutes, and Atlas needs to work about twice as fast for production. The intervention rate matters more than the 98%.</li>
+<li><b>Agility says it signed agreements for eight new facility deployments in 2026.</b> It also cites more than $300M in multi-year Digit 5 orders, but those still depend on contract milestones and product specifications. Do not count them as revenue.</li>
+<li><b>Unitree released over 300 hours of G1 whole-body demonstrations.</b> The set covers 213 tasks in LeRobot v3.0 format. Check the license before commercial use.</li>
+<li><b>China published a humanoid standards guide on Dec 18.</b> It targets at least 100 key standards by 2028. These are goals, not rules in force.</li>
+</ul>
+
+<h2>AI/ML research &amp; models</h2>
+<ul>
+<li><b>NVIDIA released Nemotron 3.5 Decision, an open-weight 8B model that scores options instead of writing text.</b> It targets tool selection, model routing and security checks in agents. It ties three other models at 66 on the Artificial Analysis Decision Index. Its model card warns that confidence scores are not calibrated, so test thresholds on your own data.</li>
+<li><b>Amazon released Ora, a 9B robot model that mixes reasoning with action tokens.</b> Weights are on Hugging Face under Apache 2.0. The paper and training code are still to come.</li>
+<li><b>BharatGen released Param 2 Embedding 1B for search across English and 22 Indian languages.</b> It is Apache 2.0 and runs on one GPU with 8 GB of memory. The team says larger models still beat it on retrieval.</li>
+<li><b>From last week: OpenAI's GPT-6.3 Astra arrived on Dec 11.</b> The Batch reports it one point behind Claude Fable 5.2 (64 against 65) on the Artificial Analysis Intelligence Index, at a lower cost per task.</li>
+<li><b>Policy to watch: the TRACE Act, introduced in Congress on Dec 9.</b> It would require platforms such as Hugging Face to register users before they download many leading open models. My source for this is an editorial that opposes the bill.</li>
+</ul>
+
+<h2>VC &amp; startup deals</h2>
+<ul>
+<li><b>Robotics and physical AI drew $50.4B in the first nine months of 2026.</b> That PitchBook figure, reported by Trending Topics, is almost twice the total for all of 2025.</li>
+<li><b>Persim Labs raised a $12M seed led by Spark Capital.</b> It trains robot policies in simulations built from human videos, with no robot demonstrations. The first model and dataset are not out yet.</li>
+<li><b>Black Forest Labs acquired Zurich robotics startup Mimic.</b> An image-model company buying a robotics team is a sign that generative labs want a route into physical AI. I could not confirm the price.</li>
+<li><b>One tracker counts 79 AI and tech rounds worth $22.3B so far in December.</b> The four largest account for more than half, so the total says little about the typical startup.</li>
+</ul>
+
+<h2>Worth a closer look</h2>
+<p><b>Amazon's FAR-1 Manipulation report.</b> It says fine-tuning alone worked for a handful of products but failed to generalize as the number of products grew. Adding step-by-step reasoning and a larger base model (60B instead of 2B) improved generalization. If that holds, robot startups that only fine-tune a small open model have a weak moat. The post describes scans per hour and links a full evaluation report and one-take video. Read those for failure rates before drawing conclusions, because the post's text does not give one.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/">SiliconANGLE on Physical Intelligence</a></li>
+<li><a href="https://www.trendingtopics.eu/physical-intelligence-funding-pi1/">Trending Topics on Physical Intelligence and &pi;1</a></li>
+<li><a href="https://far.amazon/blog/far-1-manipulation/">Amazon FAR: FAR-1 Manipulation</a></li>
+<li><a href="https://whyhumanoid.com/news/">Why Humanoid? daily news</a></li>
+<li><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year">Databricks press release</a></li>
+<li><a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">Ramp press release</a></li>
+<li><a href="https://dataconomy.com/2026/12/17/nvidia-releases-open-weight-nemotron-35-decision-model">Dataconomy on Nemotron 3.5 Decision</a></li>
+<li><a href="https://dqindia.com/data-and-ai/bharatgen-launches-open-weight-ai-model-for-multilingual-search-12920636">Dataquest India on BharatGen</a></li>
+<li><a href="https://charonhub.deeplearning.ai/issue-384">The Batch, issue 384</a></li>
+<li><a href="https://theaiinsider.tech/2026/12/17/persim-labs-raises-12m-in-seed-funding-to-train-robots-using-human-videos-and-simulation/">The AI Insider on Persim Labs</a></li>
+<li><a href="https://genztech.blog/funding-tracker/2026-12/">December 2026 funding tracker</a></li>
+</ul>
+</body></html>
